@@ -1,0 +1,11 @@
+/target/
+/.idea/
+/.vscode/
+/.classpath
+/.project
+/.settings/
+*.iml
+*.apk
+*.apks
+*.log
+.DS_Store

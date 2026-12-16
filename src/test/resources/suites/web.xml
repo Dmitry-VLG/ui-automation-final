@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Books to Scrape">
+    <test name="Web with Selenium">
+        <classes><class name="ru.kobzev.qa.tests.web.CatalogTest"/></classes>
+    </test>
+</suite>
